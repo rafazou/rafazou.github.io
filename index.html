@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rafael Reis Martins · QA e desenvolvimento</title>
+  <meta name="description" content="Rafael Reis Martins, Analista de Qualidade (QA) e desenvolvedor, no último ano de Engenharia de Software.">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root {
+      --bg: #fbfbf9;
+      --text: #1c1c1a;
+      --muted: #5c5c57;
+      --line: #e2e2dc;
+      --accent: #1f5f8b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141414;
+        --text: #ececea;
+        --muted: #a3a39d;
+        --line: #2c2c2a;
+        --accent: #7cb7e0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 4rem 1.25rem 3rem;
+    }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; letter-spacing: -.01em; text-wrap: balance; }
+    h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 3rem 0 1rem; font-weight: 600; }
+    p { margin: 0 0 1rem; }
+    .lead { color: var(--muted); font-size: 1.1rem; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+    ul.projetos { list-style: none; padding: 0; margin: 0; }
+    ul.projetos li { padding: 1rem 0; border-top: 1px solid var(--line); }
+    ul.projetos li:last-child { border-bottom: 1px solid var(--line); }
+    ul.projetos a { font-weight: 600; }
+    ul.projetos p { margin: .25rem 0 0; color: var(--muted); }
+    .tags { color: var(--muted); }
+    footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Rafael Reis Martins</h1>
+      <p class="lead">Analista de Qualidade (QA) e desenvolvedor. Último ano de Engenharia de Software na UNIVAG.</p>
+    </header>
+
+    <section aria-labelledby="sobre">
+      <h2 id="sobre">Sobre</h2>
+      <p>Trabalho como Analista de Qualidade: testo sistemas antes de chegarem ao usuário e registro cada defeito de forma que o time consiga reproduzir e corrigir.</p>
+      <p>Também atuo como QA e desenvolvedor num SaaS de gestão de frota para locadoras de veículos, com requisitos, testes, análise de dados e desenvolvimento. O projeto é privado, por isso não aparece aqui.</p>
+      <p>Quero crescer em qualidade de software e automação de testes, segurança de aplicações web e análise de dados com Python e pandas.</p>
+      <p class="tags">Python · pandas · Jupyter · SQL · PostgreSQL · JavaScript · HTML · CSS · PHP · Git</p>
+    </section>
+
+    <section aria-labelledby="projetos">
+      <h2 id="projetos">Projetos</h2>
+      <ul class="projetos">
+        <li>
+          <a href="https://github.com/rafazou/LoopInfinito">LoopInfinito</a>
+          <p>Protótipo de quiz diário de programação para alunos, com ranking e cadastro de perguntas. UNIVAG, 2023. <a href="https://rafazou.github.io/LoopInfinito/">Ver demo</a>.</p>
+        </li>
+        <li>
+          <a href="https://github.com/rafazou/cardapio-online">cardapio-online</a>
+          <p>Cardápio de restaurante em PHP com PostgreSQL, filtro por categoria e carrinho. Revisado em 2026 para tirar credenciais do código e corrigir XSS.</p>
+        </li>
+        <li>
+          <a href="https://github.com/rafazou/estudos-python">estudos-python</a>
+          <p>Caderno de fundamentos de Python no Google Colab.</p>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Código e contato no <a href="https://github.com/rafazou">GitHub</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
